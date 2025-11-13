@@ -18,7 +18,6 @@ def merge_sort(array)
           merged_array << left_el unless merged_array.count(left_el) == array.count(left_el)
           break
         else
-          # Cambiar el unles con include por unless con count del total
           merged_array << right_el unless merged_array.count(right_el) == array.count(right_el)
         end
       end
